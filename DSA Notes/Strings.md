@@ -2,7 +2,7 @@
 
 ## String Manipulation
 
-### something
+### 
 
 
 ### something
