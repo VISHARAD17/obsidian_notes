@@ -4,7 +4,7 @@
   "showLineNumber": false,
   "trashOption": "none",
   "alwaysUpdateLinks": true,
-  "showInlineTitle": true,
+  "showInlineTitle": false,
   "pdfExportSettings": {
     "includeName": true,
     "pageSize": "Letter",

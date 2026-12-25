@@ -4,22 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "eb63c694e6192e68",
+        "id": "e764d1244b8b12ba",
         "type": "tabs",
         "children": [
           {
-            "id": "cd0ac3301c81a6cc",
+            "id": "de3c9a48ac44ab53",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/Dynamic Programming.md",
+                "file": "DSA Notes/Graphs/1. DFS.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Dynamic Programming"
+              "title": "1. DFS"
             }
           }
         ]
@@ -81,8 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 295.5,
-    "collapsed": true
+    "width": 295.5
   },
   "right": {
     "id": "a4d712a6ec2540e7",
@@ -127,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DSA/Dynamic Programming.md",
+                "file": "DSA Notes/Graphs/1. DFS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -142,7 +141,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DSA/Dynamic Programming.md",
+                "file": "Clippings/Top 13 Microservices Interview Questions Answered.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -164,7 +163,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "hide-folders:Show hidden folders": false,
       "bases:Create new base": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "switcher:Open quick switcher": false,
@@ -174,9 +172,45 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "cd0ac3301c81a6cc",
+  "active": "de3c9a48ac44ab53",
   "lastOpenFiles": [
-    "DSA/Dynamic Programming.md",
+    "DSA Notes/Graphs/2. BFS.md",
+    "DSA Notes/Graphs/1. DFS.md",
+    "DSA Notes/Hashing.md",
+    "Everything Java.md",
+    "DSA Notes/Graphs/0. Fundamentals.md",
+    "DSA Notes/Arrays/1. Fundamental.md",
+    "DSA Notes/Arrays/2. Prefix Sums.md",
+    "DB migration.md",
+    "Daily TODOs.md",
+    "System Design/SQL vs NoSQL.md",
+    "System Design/PostgreSQL.md",
+    "System Design/DynamoDB.md",
+    "DSA Notes/Graphs.md",
+    "DSA Notes/Questions.md",
+    "DSA Notes/Heaps & Priority Queues.md",
+    "DSA Notes/Graphs",
+    "DSA Notes/Strings.md",
+    "DSA Notes/Arrays/Fundamental.md~",
+    "DSA Notes/Arrays",
+    "english.md",
+    "Excalidraw/Local Delivery Service.md",
+    "Excalidraw/Drawing 2026-12-07 16.04.11.excalidraw.md",
+    "Switch.md",
+    "Untitled.base",
+    "Test.md",
+    "Untitled.canvas",
+    "Untitled 1.base",
+    "Clippings/Design a File Storage Service Like Dropbox.md",
+    "Clippings/Top 13 Microservices Interview Questions Answered.md",
+    "Evan King.md",
+    "System Design/techs/Kafka.md",
+    "System Design/techs/PostgreSQL.md",
+    "DSA Notes/process_questions.py",
+    "reduce_questions.py",
+    "Excalidraw",
+    "System Design/techs",
+    "System Design",
     "public/tags/index-og-image.webp",
     "public/tags/42-style-og-image.webp",
     "public/tags/todo-og-image.webp",
@@ -187,41 +221,6 @@
     "public/dsa/index-og-image.webp",
     "public/clippings/index-og-image.webp",
     "public/leetcode-dsa-ai/todo-og-image.webp",
-    "public/static/giscus/light.css",
-    "public/static/giscus/dark.css",
-    "public/static/giscus",
-    "public/static/contentIndex.json",
-    "public/index.xml",
-    "public/favicon.ico",
-    "public/CNAME",
-    "public/static/encryptedContentIndex.json",
-    "public/sitemap.xml",
-    "public/404.html",
-    "index.md",
-    "node_modules/@img/sharp-libvips-darwin-arm64/README.md",
-    "node_modules/@esbuild/darwin-arm64/README.md",
-    "node_modules/@changesets/write/node_modules/prettier/README.md",
-    "node_modules/@lucide/icons/README.md",
-    "node_modules/@changesets/apply-release-plan/node_modules/prettier/README.md",
-    "node_modules/@quartz-community/bases-page/README.md",
-    "node_modules/@quartz-community/bases-page/CHANGELOG.md",
-    "node_modules/cliui/node_modules/ansi-regex/readme.md",
-    "node_modules/@manypkg/get-packages/node_modules/@changesets/types/README.md",
-    "node_modules/@manypkg/get-packages/node_modules/@changesets/types/CHANGELOG.md",
-    "node_modules/read-yaml-file/node_modules/js-yaml/README.md",
-    "node_modules/@changesets/config/README.md",
-    "node_modules/@manypkg/find-root/node_modules/@types/node/README.md",
-    "node_modules/@changesets/changelog-git/CHANGELOG.md",
-    "node_modules/@quartz-community/syntax-highlighting/README.md",
-    "node_modules/@quartz-community/syntax-highlighting/CHANGELOG.md",
-    "node_modules/@changesets/apply-release-plan/README.md",
-    "node_modules/@changesets/apply-release-plan/CHANGELOG.md",
-    "node_modules/@changesets/read/README.md",
-    "node_modules/@changesets/read/CHANGELOG.md",
-    "node_modules/gray-matter/node_modules/js-yaml/README.md",
-    "node_modules/@parcel/watcher/node_modules/picomatch/README.md",
-    "node_modules/@changesets/errors/README.md",
-    "node_modules/@changesets/errors/CHANGELOG.md",
     "test.canvas",
     "timepass.canvas",
     "Untitled 1.canvas",

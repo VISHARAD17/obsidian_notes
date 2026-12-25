@@ -1,33 +1,39 @@
-/* body { */
-/*   --file-line-width: 800px; */
-/* } */
-
- /* Inline code: background and font color  */
- :not(pre) > code,
- .cm-inline-code {
-   border-radius: 4px;
-   padding: 4px 8px;
-   font-size: var(--font-text-size) !important;
-   font-family: 'JetBrains Mono', 'Fira Mono', 'Consolas', monospace !important;
- }
-
-body.theme-light :not(pre) > code,
-body.theme-light .cm-inline-code {
-  background-color: #F1F1EF !important;
-  color: #000000 !important;
+/* Inline code in Reading view and the editor. */
+body.theme-light {
+  --code-inline-background: #f1f1ef;
+  --note-inline-ink: #000;
 }
 
-body.theme-dark :not(pre) > code,
-body.theme-dark .cm-inline-code {
-  background-color: #2d2d2d !important;
-  color: #e06c75 !important;
+body.theme-dark {
+  --code-inline-background: #353535;
+  --note-inline-ink: #dedede;
 }
 
-.HyperMD-codeblock,
-:not(pre) > code[class*="language-"],
-pre[class*="language-"] {
-    --code-size: var(--font-text-size) !important;
+/* Apply padding to the code itself, including when backticks are hidden. */
+body .markdown-rendered :not(pre) > code,
+body .markdown-source-view.mod-cm6 .cm-line:not(.HyperMD-codeblock)
+  span.cm-inline-code:not(.cm-formatting):not(.cm-hmd-indented-code):not(.hmd-hidden-token) {
+  padding: 2px 7px;
+  border-radius: 5px;
+  background-color: var(--code-inline-background);
+  color: var(--note-inline-ink);
+  font-family: var(--font-monospace);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
+
+/* Backtick markers are separate editor spans. Keep them outside the padding. */
+body .markdown-source-view.mod-cm6 .cm-line:not(.HyperMD-codeblock)
+  span.cm-inline-code.cm-formatting:not(.cm-hmd-indented-code) {
+  padding: 0;
+  background-color: transparent;
+}
+
+/* .HyperMD-codeblock, */
+/* :not(pre) > code[class*="language-"], */
+/* pre[class*="language-"] { */
+/*     --code-size: var(--font-text-size) !important;
+} */
 
 body.theme-light .HyperMD-codeblock,
 body.theme-light :not(pre) > code[class*="language-"],
@@ -86,10 +92,8 @@ body.fancy-cursor .mod-cm6 .cm-line {
 /*   color: #4784e6 !important; */
 /* } */
 
-/* Bullet list spacing between dot and text */
-ul li::marker {
-  content: "• ";
-  letter-spacing: 0.5em;
+:root {
+  --list-marker-padding: 1em;
 }
 
 /* Normal text color - slightly less white, excluding bold, italic, headers, etc. */
@@ -116,6 +120,7 @@ body.theme-dark .cm-header-4,
 body.theme-dark .cm-header-5,
 body.theme-dark .cm-header-6 {
   color: var(--text-normal) !important;
+  font-weight: normal !important;
 }
 
 body.theme-light .markdown-preview-view,
@@ -141,4 +146,5 @@ body.theme-light .cm-header-4,
 body.theme-light .cm-header-5,
 body.theme-light .cm-header-6 {
   color: var(--text-normal) !important;
+  font-weight: normal !important;
 }

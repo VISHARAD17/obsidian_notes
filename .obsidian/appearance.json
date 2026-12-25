@@ -5,8 +5,8 @@
   "translucency": false,
   "baseFontSize": 15,
   "monospaceFontFamily": "JetBrainsMono Nerd Font",
-  "textFontFamily": "JetBrainsMono Nerd Font",
-  "interfaceFontFamily": "JetBrainsMono Nerd Font",
+  "textFontFamily": "Open Sans",
+  "interfaceFontFamily": "Open Sans",
   "enabledCssSnippets": [
     "customCss"
   ],

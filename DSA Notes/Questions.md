@@ -8,11 +8,11 @@
 Difficulty: Easy | Pattern: HashSet for O(1) lookup
 Why: The simplest trade-space-for-time problem. The set.add() returns false on duplicate pattern is reused in 40+ problems. Always the first question to warm up.
 
-**2. Move Zeroes — #283**
+**2. Move Zeroes — #283**✅ 
 Difficulty: Easy | Pattern: Read/Write two pointers (in-place partition)
 Why: The read-pointer scans, write-pointer places valid elements. This partition mechanic is the foundation of QuickSort, Remove Duplicates, and Dutch National Flag.
 
-**3. Find All Numbers Disappeared in an Array — #448**
+**3. Find All Numbers Disappeared in an Array — #448** ✅
 Difficulty: Easy | Pattern: Index-as-hash (negation marking), O(1) space
 Why: Teaches using the array itself as a hash map. Values bounded by [1,n] → use index nums[i]-1 as the key. This O(1) space trick recurs in #287 and any "bounded value" problem.
 
@@ -32,23 +32,23 @@ Why: Thinking in two passes — forward and backward — is a recurring trick. T
 Difficulty: Medium | Pattern: Floyd's cycle detection (array as implicit graph)
 Why: The array nums[i] defines a pointer graph. Applying fast/slow pointers on an array is a key meta-skill — learning to model a problem in a different domain. O(1) space with no modification to input.
 
-**8. Maximum Product Subarray — #152**
+**8. Maximum Product Subarray — #152** ✅ 
 Difficulty: Medium | Pattern: DP tracking both max and min simultaneously
 Why: Negative × negative = positive, so you must track both maxSoFar and minSoFar. The "track both extremes" DP pattern appears wherever sign flips can occur.
 
-**9. Rotate Array — #189**
+**9. Rotate Array — #189** ✅ 
 Difficulty: Medium | Pattern: Triple reverse trick (in-place rotation)
 Why: Reverse whole array → reverse first k → reverse rest. This O(1) space rotation is a common follow-up in array manipulation interviews and models circular buffer rotation.
 
-**10. Majority Element — #169**
+**10. Majority Element — #169**  ✅ 
 Difficulty: Easy | Pattern: Boyer-Moore voting algorithm
 Why: Maintain a candidate and a count; increment on match, decrement otherwise. O(1) space with no sorting or hashing. A genuinely surprising algorithm that interviewers love because the correctness proof is non-obvious. Fills the voting-algorithm gap.
 
-**11. Majority Element II — #229**
+**11. Majority Element II — #229**✅ 
 Difficulty: Medium | Pattern: Generalized Boyer-Moore (two candidates for >n/3)
 Why: Extends #169 to find all elements appearing more than n/3 times. At most two can exist → track two candidates simultaneously, then verify in a second pass. Teaches generalizing an algorithm from k=2 to arbitrary k.
 
-**12. First Missing Positive — #41**
+**12. First Missing Positive — #41**✅ 
 Difficulty: Hard | Pattern: Index-as-hash (cyclic sort / placement)
 Why: The hardest "index-as-hash" problem. Place each number at its correct index (nums[i]-1), then scan for the first mismatch. O(n) time, O(1) space. A top-tier interview problem that tests deep array manipulation thinking.
 
@@ -832,20 +832,20 @@ Why: Find all bridges in an undirected graph using discovery times and low-link 
 
 ### 12.1 — Grid BFS & Multi-Source BFS
 
-**178. 01 Matrix — #542**
+**178. 01 Matrix — #542**.   ✅
 Difficulty: Medium | Pattern: Multi-source BFS from all 0s simultaneously
 Why: Add all 0s to the queue first, then BFS outward — each non-zero cell gets its distance when first visited. This "expand from all sources simultaneously" is the BFS distance-from-source pattern.
 
-**179. Rotting Oranges — #994**
+**179. Rotting Oranges — #994**.✅ 
 Difficulty: Medium | Pattern: Multi-source BFS (simultaneous spread) + fresh-count tracking
 Why: All rotten oranges spread simultaneously each minute. Level count = minutes. Track fresh count to detect if any are unreachable. Models virus spread, network propagation, and fire simulation.
 
-**180. Walls and Gates — #286** 🔒
+**180. Walls and Gates — #286** 🔒 .✅
 Difficulty: Medium | Pattern: Multi-source BFS from all gates
 Why: Same as #542 but with named semantics. BFS from all gates fills distances to empty rooms. Reinforces multi-source BFS and handles unreachable cells (INF remains).
-↪ 🔒 Premium. Free substitute: **#1162 As Far from Land as Possible** (same multi-source BFS, maximises the distance instead).
+↪ 🔒 Premium. Free substitute: **#1162 As Far from Land as Possible**  .✅(same multi-source BFS, maximises the distance instead).
 
-**181. Shortest Path in Binary Matrix — #1091**
+**181. Shortest Path in Binary Matrix — #1091**.✅ 
 Difficulty: Medium | Pattern: BFS on grid (8-directional), shortest path
 Why: BFS always finds the shortest unweighted path. This problem adds 8-directional movement, a common variant. BFS level count = path length.
 

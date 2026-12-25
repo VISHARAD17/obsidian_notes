@@ -40,5 +40,13 @@
       ],
       "key": "H"
     }
+  ],
+  "flash-navigation:start-navigation": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "\\"
+    }
   ]
 }

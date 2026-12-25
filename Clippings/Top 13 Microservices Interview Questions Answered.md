@@ -11,7 +11,6 @@ tags:
 ---
 
 Here are the top 13 must-know interview questions with answers:
-
 ## 1\. Microservices
 
 > “What problems do microservices solve & what new problems do they create?”
