@@ -148,3 +148,8 @@ body.theme-light .cm-header-6 {
   color: var(--text-normal) !important;
   font-weight: normal !important;
 }
+
+/* Remove padding only from the outer Columns container. */
+.columnParent:not(.columnParent .columnParent) {
+  padding: 0;
+}

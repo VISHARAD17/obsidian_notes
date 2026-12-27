@@ -775,51 +775,51 @@ Why: Maintain one element from each list in a min-heap, track the current max. T
 
 ### 11.1 — Grid DFS (Flood Fill)
 
-**167. Number of Islands — #200**
+**167. Number of Islands — #200**  ✅
 Difficulty: Medium | Pattern: Grid DFS — visit and mark (flood fill)
 Why: The canonical graph/grid problem. The "mark visited then recurse in 4 directions" pattern is the template for all 2D connectivity problems. Non-negotiable.
 
-**168. Max Area of Island — #695**
+**168. Max Area of Island — #695**.  ✅
 Difficulty: Medium | Pattern: Grid DFS — return component size
 Why: DFS returns the area of each island component. Teaches that DFS can return values, not just mark visited. The "DFS returns component property" pattern appears in 10+ grid problems.
 
-**169. Flood Fill — #733**
+**169. Flood Fill — #733**  ✅
 Difficulty: Easy | Pattern: DFS with color replacement (handle same-color edge case)
 Why: The simplest grid DFS. The edge case: if oldColor == newColor, return immediately to avoid infinite loops. Models paint-bucket tool, region recoloring, and network segment updates.
 
-**170. Surrounded Regions — #130**
+**170. Surrounded Regions — #130**  ✅
 Difficulty: Medium | Pattern: Border DFS to mark "safe" cells, then flip the rest
 Why: Don't solve the hard direction — find all 'O's connected to the border (easy) and mark them safe. Everything else gets flipped. Teaches solving the complement when that's easier.
 
-**171. Number of Enclaves — #1020**
+**171. Number of Enclaves — #1020**  ✅
 Difficulty: Medium | Pattern: Border DFS to subtract border-connected cells
 Why: Extends #130 — count land cells NOT reachable from the border. DFS from all border land, mark visited, then count remaining. Reinforces the "border reachability" pattern.
 
-**172. Pacific Atlantic Water Flow — #417**
+**172. Pacific Atlantic Water Flow — #417**  ✅
 Difficulty: Medium | Pattern: Reverse DFS/BFS from both borders, find intersection
 Why: Instead of "can (i,j) reach the ocean?", ask "which cells can the ocean reach going backwards?". Multi-source reverse DFS from both borders. The intersection is the answer. A key problem-reversal insight.
 
 ### 11.2 — Graph Coloring (Bipartite)
 
-**173. Is Graph Bipartite? — #785**
+**173. Is Graph Bipartite? — #785**  ✅
 Difficulty: Medium | Pattern: 2-coloring via DFS/BFS — conflict detection
 Why: Color each node opposite to its neighbors; a conflict means an odd-length cycle exists and the graph isn't bipartite. Handle disconnected components by looping over all nodes. Bipartite checking underlies matching problems, conflict scheduling, and two-team partitioning — and it's asked constantly.
 
-**174. Possible Bipartition — #886**
+**174. Possible Bipartition — #886**  ✅
 Difficulty: Medium | Pattern: Build graph from dislike pairs → 2-coloring
 Why: The applied version of #785 — the graph is implicit in a list of "these two can't be together" constraints. Recognizing "split into two groups with conflicts" as bipartite checking is the entire skill. Also solvable with Union-Find, which makes a good comparison.
 
 ### 11.3 — Cycles, Bridges & Eulerian Paths
 
-**175. Clone Graph — #133**
+**175. Clone Graph — #133** ✅
 Difficulty: Medium | Pattern: DFS + HashMap (original → clone) for cycle-safe copying
 Why: The HashMap<Node, Node> maps original to its clone, preventing infinite loops in cyclic graphs. This "visited map" pattern is used in any graph copy/serialization problem.
 
-**176. Reconstruct Itinerary — #332**
+**176. Reconstruct Itinerary — #332** ✅
 Difficulty: Hard | Pattern: Hierholzer's algorithm (Eulerian path) — post-order edge consumption
 Why: Use every edge exactly once — an *edge*-visiting traversal, not a vertex-visiting one. The trick: greedily consume edges in lexical order and append the node to the result *after* recursion (post-order), then reverse. Fundamentally different from vertex-visiting DFS — this is edge-visiting DFS. Models route reconstruction and DNA fragment assembly.
 
-**177. Critical Connections in a Network — #1192**
+**177. Critical Connections in a Network — #1192** 
 Difficulty: Hard | Pattern: Tarjan's bridge-finding (DFS discovery time + low-link values)
 Why: Find all bridges in an undirected graph using discovery times and low-link values. Models network reliability — single points of failure. The low-link technique also gives you articulation points and strongly connected components.
 ↪ Course Schedule (#207) in §13 is the canonical DFS cycle-detection problem (3-color marking).
