@@ -819,7 +819,7 @@ Why: The HashMap<Node, Node> maps original to its clone, preventing infinite loo
 Difficulty: Hard | Pattern: Hierholzer's algorithm (Eulerian path) — post-order edge consumption
 Why: Use every edge exactly once — an *edge*-visiting traversal, not a vertex-visiting one. The trick: greedily consume edges in lexical order and append the node to the result *after* recursion (post-order), then reverse. Fundamentally different from vertex-visiting DFS — this is edge-visiting DFS. Models route reconstruction and DNA fragment assembly.
 
-**177. Critical Connections in a Network — #1192** 
+**177. Critical Connections in a Network — #1192**  ✅
 Difficulty: Hard | Pattern: Tarjan's bridge-finding (DFS discovery time + low-link values)
 Why: Find all bridges in an undirected graph using discovery times and low-link values. Models network reliability — single points of failure. The low-link technique also gives you articulation points and strongly connected components.
 ↪ Course Schedule (#207) in §13 is the canonical DFS cycle-detection problem (3-color marking).

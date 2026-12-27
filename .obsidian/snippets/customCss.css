@@ -98,18 +98,12 @@ body.fancy-cursor .mod-cm6 .cm-line {
 
 /* Normal text color - slightly less white, excluding bold, italic, headers, etc. */
 body.theme-dark .markdown-preview-view,
+body.theme-dark .columnChild,
 body.theme-dark .markdown-source-view.mod-cm6 .cm-line {
   color: #B0ACAC !important;
 }
 
-body.theme-dark .markdown-preview-view strong,
-body.theme-dark .markdown-preview-view em,
-body.theme-dark .markdown-preview-view h1,
-body.theme-dark .markdown-preview-view h2,
-body.theme-dark .markdown-preview-view h3,
-body.theme-dark .markdown-preview-view h4,
-body.theme-dark .markdown-preview-view h5,
-body.theme-dark .markdown-preview-view h6,
+body.theme-dark :is(.markdown-preview-view, .columnChild) :is(strong, em, h1, h2, h3, h4, h5, h6),
 body.theme-dark .inline-title,
 body.theme-dark .cm-strong,
 body.theme-dark .cm-em,
@@ -124,18 +118,12 @@ body.theme-dark .cm-header-6 {
 }
 
 body.theme-light .markdown-preview-view,
+body.theme-light .columnChild,
 body.theme-light .markdown-source-view.mod-cm6 .cm-line {
   color: #2a2a2a !important;
 }
 
-body.theme-light .markdown-preview-view strong,
-body.theme-light .markdown-preview-view em,
-body.theme-light .markdown-preview-view h1,
-body.theme-light .markdown-preview-view h2,
-body.theme-light .markdown-preview-view h3,
-body.theme-light .markdown-preview-view h4,
-body.theme-light .markdown-preview-view h5,
-body.theme-light .markdown-preview-view h6,
+body.theme-light :is(.markdown-preview-view, .columnChild) :is(strong, em, h1, h2, h3, h4, h5, h6),
 body.theme-light .inline-title,
 body.theme-light .cm-strong,
 body.theme-light .cm-em,
@@ -153,3 +141,4 @@ body.theme-light .cm-header-6 {
 .columnParent:not(.columnParent .columnParent) {
   padding: 0;
 }
+
