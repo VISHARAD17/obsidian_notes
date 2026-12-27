@@ -22,8 +22,19 @@
               "icon": "lucide-file",
               "title": "DSA_TODO"
             }
+          },
+          {
+            "id": "370982e43956324d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "1398266d8af145ea",
@@ -149,7 +160,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "DSA Notes/DSA_TODO.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -195,10 +205,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "d9f77b54f3f53007",
+  "active": "370982e43956324d",
   "lastOpenFiles": [
-    "DSA Notes/Graphs/2.BFS.md",
     "DSA Notes/DSA_TODO.md",
+    "DSA Notes/Graphs/2.BFS.md",
     "DSA Notes/Questions.md",
     "DSA Notes/Graphs/1.DFS.md",
     "DSA Notes/Graphs/0.Basics.md",
